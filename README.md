@@ -1,6 +1,6 @@
 # Arthur Itey
 
-**Staff AI Systems & Full-Stack Engineer** · Paris, FR (Remote / Relocation OK) · Bilingual FR/EN
+**Staff AI Systems & Full-Stack Engineer**
 
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-arthuryeti-18181B?style=flat-square&labelColor=09090B)](https://huggingface.co/arthuryeti)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iteyarthur-18181B?style=flat-square&logo=linkedin&logoColor=fafafa&labelColor=09090B)](https://www.linkedin.com/in/iteyarthur/)
